@@ -2,7 +2,7 @@
 
 BlurOut PDF is a small, offline Windows document viewer for PDFs and raster images, focused on drawing rectangular redactions and saving a shareable copy.
 
-![BlurOut PDF showing a pending redaction in dark mode](docs/assets/ui-preview.png)
+![BlurOut PDF showing how to redact a name](docs/assets/blurout-pdf-demo.gif)
 
 ## Current features
 
